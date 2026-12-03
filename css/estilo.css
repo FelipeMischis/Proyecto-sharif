@@ -1,0 +1,192 @@
+/* LOGO DEL HEADER */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo h1 {
+    margin: 0;
+}
+
+
+
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #111318;
+            color: white;
+        }
+
+        /* HEADER */
+        header {
+            background: #191c23;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #C8102E;
+        }
+
+        header h1 {
+            color: #C8102E;
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #C8102E;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 60px 20px 35px;
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .hero span {
+            color: #C8102E;
+        }
+
+        .hero p {
+            color: #b5b5b5;
+            font-size: 17px;
+        }
+
+        /* TARJETAS */
+        a {
+            color: white;
+            text-decoration: none;
+        }
+        .players {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            padding: 35px 8%;
+        }
+
+        .card {
+            background: #1c2029;
+            border-radius: 15px;
+            overflow: hidden;
+            text-align: center;
+            border: 1px solid #303541;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #C8102E;
+        }
+
+        .card img {
+            width: 100%;
+            height: 270px;
+            object-fit: contain;
+            background: #242833;
+        }
+
+        .card-content {
+            padding: 22px;
+        }
+
+        .card h3 {
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .team {
+            color: #C8102E;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .stats {
+            color: #c4c4c4;
+            line-height: 1.8;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .vote-btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #C8102E;
+            color: white;
+            cursor: pointer;
+            font-size: 15px;
+            transition: 0.2s;
+        }
+
+        .vote-btn:hover {
+            background: #C8102E;
+        }
+
+        .vote-btn:disabled {
+            background: #555;
+            cursor: not-allowed;
+        }
+
+   
+        /* FOOTER */
+        footer {
+            background: #191c23;
+            text-align: center;
+            padding: 25px;
+            color: #aaa;
+            border-top: 2px solid #C8102E;
+        }
+
+        footer span {
+            color: #C8102E;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 1000px) {
+            .players {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .players {
+                grid-template-columns: 1fr;
+                padding: 25px 8%;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+        }
